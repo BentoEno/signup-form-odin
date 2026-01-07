@@ -6,9 +6,57 @@
 #main-container {
     display: flex;
     width: 100%;
-    gap: 5%;
+}
+
+/* side bar */
+.sidebar {
+    width: 100%;
+    height: 100vh;
+    flex: 2;
+    background-image: url(../resource/craig-whitehead-lbekri_riMg-unsplash.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 .logo-container {
-    
+    margin-top: 25%;
+    padding: .75rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(143, 143, 143, 0.5);
+}
+
+.logo-image {
+    height: 70%;
+}
+
+.logo-text {
+    font-size: 2rem;
+}
+.bg-credit {
+    color: rgb(159, 159, 159);
+    text-align: center;
+    font-size: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.credit-link {
+    color: rgb(159, 159, 159);
+}
+
+/* form  */
+.form-container {
+    padding-left: 3%;
+    background-color: whitesmoke;
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
