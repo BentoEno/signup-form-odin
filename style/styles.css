@@ -60,7 +60,9 @@
     flex-direction: column;
     justify-content: center;
 }
-
+ div > * {
+    flex: 0 1 auto;
+ }
 .form-container h2 {
     padding: 0 5%;
     font-family: Montserrat;
