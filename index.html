@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Odin Sign-up Form</title>
     <link rel="stylesheet" href="style/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <div id="main-container">
@@ -22,26 +25,38 @@
             <div class="signup-form">
                 <form action="" method="get">
                     <fieldset>
-                        <legend>Let's Do This!</legend>
-                        <label for="firstName">FIRST NAME</label>
-                        <input type="text" id="firstName">
+                        <legend>Let's do this!</legend>
+                        <div class="inputForm">
+                            <label for="firstName">FIRST NAME</label>
+                            <input type="text" id="firstName" required>
+                        </div>
+                                
+                        <div class="inputForm">
+                            <label for="lastName">LAST NAME</label>
+                            <input type="text" id="lastName" required>
+                        </div>
 
-                        <label for="lastName">LAST NAME</label>
-                        <input type="text" id="lastName">
+                        <div class="inputForm">
+                            <label for="email">EMAIL</label>
+                            <input type='email' id="email" required>
+                        </div>
 
-                        <label for="email">EMAIL</label>
-                        <input type='email' id="email">
+                        <div class="inputForm">
+                            <label for="phoneNumber">PHONE NUMBER</label>
+                            <input type="tel" pattern="/\d/" placeholder="e.g., 6281818271920" required>
+                        </div>
 
-                        <label for="phoneNumber">PHONE NUMBER</label>
-                        <input type="tel">
+                        <div class="inputForm">
+                            <label for="password">PASSWORD</label>
+                            <input type="password" id="password" required minlength="8">
+                        </div>
 
-                        <label for="password">PASSWORD</label>
-                        <input type="password" id="password">
-
-                        <label for="confirmPassword">CONFIRM PASSWORD</label>
-                        <input type="password" id="confirmPassword">
+                        <div class="inputForm">
+                            <label for="confirmPassword">CONFIRM PASSWORD</label>
+                            <input type="password" id="confirmPassword" required minlength="8">
+                        </div>
                     </fieldset>
-                    <button>Create Account</button>
+                    <button type="submit">Create Account</button>
                 </form>
                 <p class="login-question">Already have an account? <a href="" class="login">Log In</a></p>
             </div>
